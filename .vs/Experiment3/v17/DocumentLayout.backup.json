@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MARWADI UNIVERSITY\\Computer Science and Engineering\\Semester 5\\.NET TECHNOLOGIES\\Experiment3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD3AC798-78E2-4A40-8537-52856EA8806E}|Experiment3.csproj|d:\\marwadi university\\computer science and engineering\\semester 5\\.net technologies\\experiment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD3AC798-78E2-4A40-8537-52856EA8806E}|Experiment3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MARWADI UNIVERSITY\\Computer Science and Engineering\\Semester 5\\.NET TECHNOLOGIES\\Experiment3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\MARWADI UNIVERSITY\\Computer Science and Engineering\\Semester 5\\.NET TECHNOLOGIES\\Experiment3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T04:32:40.436Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
